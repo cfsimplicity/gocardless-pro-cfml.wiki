@@ -1,4 +1,4 @@
-##Create a customer
+## Create a customer
 
 [API docs: Create a customer](https://developer.gocardless.com/api-reference/#customers-create-a-customer)
 
@@ -21,7 +21,7 @@ customer = result.resource;
 customerID = customer.id;
 ```
 
-##List customers
+## List customers
 
 [API docs: List customers](https://developer.gocardless.com/api-reference/#customers-list-customers)
 
@@ -31,7 +31,7 @@ result = gocardless.customers().list().execute();
 customers = result.data.customers;// an array
 ```
 
-##Get a single customer
+## Get a single customer
 
 [API docs: Get a single customer](https://developer.gocardless.com/api-reference/#customers-get-a-single-customer)
 
@@ -42,7 +42,7 @@ customer = result.resource;
 customerID = customer.id;
 ```
 
-##Update a customer
+## Update a customer
 
 [API docs: Update a customer](https://developer.gocardless.com/api-reference/#customers-update-a-customer)
 
