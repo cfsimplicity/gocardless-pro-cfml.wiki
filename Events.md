@@ -1,4 +1,4 @@
-##List events
+## List events
 
 [API docs: List events](https://developer.gocardless.com/api-reference/#events-list-events)
 
@@ -10,7 +10,7 @@ result = gocardless.events().list()
 events = result.data.events;// an array
 ```
 
-##Get a single event
+## Get a single event
 
 [API docs: Get a single event](https://developer.gocardless.com/api-reference/#events-get-a-single-event)
 
