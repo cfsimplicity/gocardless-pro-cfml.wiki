@@ -1,4 +1,4 @@
-##Create a redirect flow
+## Create a redirect flow
 
 [API docs: Create a redirect flow](https://developer.gocardless.com/api-reference/#redirect-flows-create-a-redirect-flow)
 
@@ -19,7 +19,7 @@ mandateFormUrl = redirectFlow.redirect_url;
 
 A successful result struct will include a redirect flow resource (as an embedded `resource` struct). You'll want to associate its `id` with the user's database record and then redirect them to the object's `redirect_url` so they can complete their mandate on GoCardless's website.
 
-##Complete a redirect flow
+## Complete a redirect flow
 
 [API docs: Complete a redirect flow](https://developer.gocardless.com/api-reference/#redirect-flows-complete-a-redirect-flow)
 
@@ -37,7 +37,7 @@ customerBankAccountID = redirectFlow.links.customer_bank_account;
 creditorID = redirectFlow.links.creditor;
 ```
 
-##Get a redirect flow
+## Get a redirect flow
 
 [API docs: Get a single redirect flow](https://developer.gocardless.com/api-reference/#redirect-flows-get-a-single-redirect-flow)
 
