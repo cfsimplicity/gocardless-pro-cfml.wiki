@@ -1,4 +1,4 @@
-##Create a refund
+## Create a refund
 
 [API docs: Create a refund](https://developer.gocardless.com/api-reference/#refunds-create-a-refund)
 
@@ -16,7 +16,7 @@ refund = result.resource;
 refundID = refund.id;
 ```
 
-##List refunds
+## List refunds
 
 [API docs: Create a refund](https://developer.gocardless.com/api-reference/#refunds-list-refunds)
 
@@ -28,7 +28,7 @@ result = gocardless.refunds().list()
 refunds = result.data.refunds;// an array
 ```
 
-##Get a single refund
+## Get a single refund
 
 [API docs: Get a single refund](https://developer.gocardless.com/api-reference/#refunds-get-a-single-refund)
 
@@ -39,7 +39,7 @@ refund = result.resource;
 refundID = refund.id;
 ```
 
-##Update a refund
+## Update a refund
 
 [API docs: Update a refund](https://developer.gocardless.com/api-reference/#refunds-update-a-refund)
 
