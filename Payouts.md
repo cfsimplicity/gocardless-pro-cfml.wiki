@@ -1,4 +1,4 @@
-##List payouts
+## List payouts
 
 [API docs: List payouts](https://developer.gocardless.com/api-reference/#payouts-list-payouts)
 
@@ -13,7 +13,7 @@ result = gocardless.payouts()
 payouts = result.data.payouts;// an array
 ```
 
-##Get a single payout
+## Get a single payout
 
 [API docs: Get a single payout](https://developer.gocardless.com/api-reference/#payouts-get-a-single-payout)
 
