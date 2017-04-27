@@ -1,4 +1,4 @@
-##Create a subscription
+## Create a subscription
 
 [API docs: Create a subscription](https://developer.gocardless.com/api-reference/#subscriptions-create-a-subscription)
 
@@ -15,7 +15,7 @@ subscription = result.resource;
 subscriptionID = subscription.id;
 ```
 
-##List subscriptions
+## List subscriptions
 
 [API docs: List subscriptions](https://developer.gocardless.com/api-reference/#subscriptions-list-subscriptions)
 
@@ -27,7 +27,7 @@ result = gocardless.subscriptions().list()
 subscriptions = result.data.subscriptions;// an array
 ```
 
-##Get a single subscription
+## Get a single subscription
 
 [API docs: Get a single subscription](https://developer.gocardless.com/api-reference/#subscriptions-get-a-single-subscription)
 
@@ -38,7 +38,7 @@ subscription = result.resource;
 subscriptionID = subscription.id;
 ```
 
-##Update a subscription
+## Update a subscription
 
 [API docs: Update a subscription](https://developer.gocardless.com/api-reference/#subscriptions-update-a-subscription)
 
@@ -50,7 +50,7 @@ result = gocardless.subscriptions().update( "SB123" )
 	.execute();
 ```
 
-##Cancel a subscription
+## Cancel a subscription
 
 [API docs: Cancel a subscription](https://developer.gocardless.com/api-reference/#subscriptions-cancel-a-subscription)
 
