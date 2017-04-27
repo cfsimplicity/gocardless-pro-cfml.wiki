@@ -1,4 +1,4 @@
-##Create a payment
+## Create a payment
 
 [API docs: Create a payment](https://developer.gocardless.com/api-reference/#payments-create-a-payment)
 
@@ -18,7 +18,7 @@ payment = result.resource;
 paymentID = payment.id;
 ```
 
-##List payments
+## List payments
 
 [API docs: Create a payment](https://developer.gocardless.com/api-reference/#payments-list-payments)
 
@@ -30,7 +30,7 @@ result = gocardless.payments().list()
 payments = result.data.payments;// an array
 ```
 
-##Get a single payment
+## Get a single payment
 
 [API docs: Get a single payment](https://developer.gocardless.com/api-reference/#payments-get-a-single-payment)
 
@@ -41,7 +41,7 @@ payment = result.resource;
 paymentID = payment.id;
 ```
 
-##Update a payment
+## Update a payment
 
 [API docs: Update a payment](https://developer.gocardless.com/api-reference/#payments-update-a-payment)
 
@@ -52,7 +52,7 @@ result = gocardless.payments().update( "PM123" )
 	.execute();
 ```
 
-##Cancel a payment
+## Cancel a payment
 
 [API docs: Cancel a payment](https://developer.gocardless.com/api-reference/#payments-cancel-a-payment)
 
@@ -65,7 +65,7 @@ payment = result.resource;
 paymentStatus = payment.status;
 ```
 
-##Retry a payment
+## Retry a payment
 
 [API docs: Retry a payment](https://developer.gocardless.com/api-reference/#payments-retry-a-payment)
 
