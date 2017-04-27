@@ -1,4 +1,4 @@
-##Create a mandate
+## Create a mandate
 
 [API docs: Create a mandate](https://developer.gocardless.com/api-reference/#mandates-create-a-mandate)
 
@@ -16,7 +16,7 @@ mandate = result.resource;
 mandateID = mandate.id;
 ```
 
-##List mandates
+## List mandates
 
 [API docs: List mandates](https://developer.gocardless.com/api-reference/#mandates-list-mandates)
 
@@ -30,7 +30,7 @@ result = gocardless.mandates()
 mandates = result.data.mandates;// an array
 ```
 
-##Get a single mandate
+## Get a single mandate
 
 [API docs: Get a single mandate](https://developer.gocardless.com/api-reference/#mandates-get-a-single-mandate)
 
@@ -41,7 +41,7 @@ mandate = result.resource;
 mandateID = mandate.id;
 ```
 
-##Update a mandate
+## Update a mandate
 
 [API docs: Update a mandate](https://developer.gocardless.com/api-reference/#mandates-update-a-mandate)
 
@@ -52,7 +52,7 @@ result = gocardless.mandates().update( "MD123" )
 	.execute();
 ```
 
-##Cancel a mandate
+## Cancel a mandate
 
 [API docs: Cancel a mandate](https://developer.gocardless.com/api-reference/#mandates-cancel-a-mandate)
 
@@ -65,7 +65,7 @@ mandate = result.resource;
 mandateStatus = mandate.status;
 ```
 
-##Reinstate a mandate
+## Reinstate a mandate
 
 [API docs: Reinstate a mandate](https://developer.gocardless.com/api-reference/#mandates-reinstate-a-mandate)
 
