@@ -1,4 +1,4 @@
-##Create a customer bank account
+## Create a customer bank account
 
 [API docs: Create a customer bank account](https://developer.gocardless.com/api-reference/#customer-bank-accounts-create-a-customer-bank-account)
 
@@ -17,7 +17,7 @@ customerBankAccount = result.resource;
 customerBankAccountID = customerBankAccount.id;
 ```
 
-##List customer bank accounts
+## List customer bank accounts
 
 [API docs: List customer bank accounts](https://developer.gocardless.com/api-reference/#customer-bank-accounts-list-customer-bank-accounts)
 
@@ -29,7 +29,7 @@ result = gocardless.customerBankAccounts().list()
 customerBankAccounts = result.data.customer_bank_accounts;// an array
 ```
 
-##Get a single customer bank account
+## Get a single customer bank account
 
 [API docs: Get a single customer bank account](https://developer.gocardless.com/api-reference/#customer-bank-accounts-get-a-single-customer-bank-account)
 
@@ -39,7 +39,7 @@ result = gocardless.customerBankAccounts().get( "BA123" ).execute();
 customerBankAccount = result.resource;
 ```
 
-##Update a customer bank account
+## Update a customer bank account
 
 [API docs: Update a customer bank account](https://developer.gocardless.com/api-reference/#customer-bank-accounts-update-a-customer-bank-account)
 
@@ -50,7 +50,7 @@ result = gocardless.customerBankAccounts().update( "BA123" )
 	.execute();
 ```
 
-##Disable a customer bank account
+## Disable a customer bank account
 
 [API docs: Dislabe a customer bank account](https://developer.gocardless.com/api-reference/#customer-bank-accounts-disable-a-customer-bank-account)
 
